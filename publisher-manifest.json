@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "eace2aa510b25f3486024729",
+  "owner": "yxqcax",
+  "repo": "page-baf592cda51803319d66f808",
+  "title": "云上上海(PUPUUP)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "baf592cda51803319d66f808",
+      "a": "云上上海(PUPUUP)",
+      "b": "2027官方最新地址导航",
+      "entity": "云上上海(PUPUUP)",
+      "brand": "云上上海(PUPUUP)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f5eb1e4a0ea375d708bbc168b3a118ec4202cbd07de7a745924606d2a7bc7bc2",
+      "content": {
+        "primary_entity": "云上上海(PUPUUP)",
+        "keyword1": "云上上海(PUPUUP)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，按系统选择即可。",
+          "AI_CLIENTS_TITLE": "客户端按设备选",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "立即配置订阅",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档订阅，按月付或年付灵活选择。基础版适合轻度上网与日常流媒体，旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版则面向多人多设备场景，支持企业定制路由。客户端按设备系统选择，订阅导入后即可在对应终端上使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数与节点类型三个维度判断哪档套餐更贴合日常使用。",
+          "AI_FEATURES_TITLE": "套餐怎么挑",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合单人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，IPLC 专线与原生流媒体解锁兼顾游戏与影音。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，支持企业定制路由与专属客户经理服务。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按场景选档",
+          "AI_FEATURE_TITLE_3": "按人数选档",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置的流程，设备端按对应客户端文档操作。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "云上上海(PUPUUP)提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台。年付方案价格更优，旗舰版与团队版分别面向游戏加速与多人协作场景。",
+          "AI_HERO_SUBTITLE": "多档订阅覆盖日常与团队使用",
+          "AI_HIGHLIGHT_1": "三档订阅按需选择",
+          "AI_HIGHLIGHT_2": "年付价格更划算",
+          "AI_HIGHLIGHT_3": "全节点流媒体解锁",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与节点类型上逐步升级，可按使用人数与场景对照选择。基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量需求与同时在线设备数，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐支持的设备数量，核对是否满足当前使用要求。",
+          "AI_STEP_TEXT_3": "在对应设备上安装客户端，按照客户端文档导入订阅信息完成配置。",
+          "AI_STEP_TITLE_1": "选服务档位",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云上上海多档订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备。按设备数与月流量挑选即可。",
+          "AI_FAQ_ANSWER_2": "可以。基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出数量时可在套餐间升级。",
+          "AI_FAQ_ANSWER_3": "年付比月付更实惠，例如基础版按年付仅需 ¥150/年，旗舰版按年付仅需 ¥350/年，团队版按年付仅需 ¥850/年。",
+          "AI_FAQ_ANSWER_4": "Windows 推荐 Clash Verge 或 v2rayN，macOS 推荐 ClashX Meta 或 Stash，iOS 推荐 Shadowrocket 或 Stash，Android 推荐 Clash Meta for Android 或 v2rayNG。",
+          "AI_FAQ_ANSWER_5": "订阅按所选计费周期生效，到期前会提醒续费。更换套餐后新的流量与设备数在下一个周期更新。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_4": "各平台推荐哪些客户端软件？",
+          "AI_FAQ_QUESTION_5": "订阅到期后如何续费或更换套餐？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bctgf.cn",
+    "host": "bctgf.cn"
+  },
+  "file_hashes": {
+    "index.html": "81d7e26b5f823f6b3c20d6e35cef23218eb615bc977e22743e1375a1774c4609",
+    "sitemap.xml": "54a66e902e104462022f80af7ca1b0c02b0186fc89c306f8c3bdc10747b1a11e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "613f3e56a4673537996588e29c52bafc188ecee7a0b43596a8419a3dbfe30469",
+    "robots.txt": "8b9c7e76941448855fd5890c0659ab1ca750d5930f2647e12b6f6658ae13dd7a",
+    "5a68a8c220e4dcb2ec2c84560996e8d6.txt": "183b5be5d50e71fb063f58f8894e0461765c84d031ca60318becf72e176def2b"
+  },
+  "revision": "29570b059d6504fbf1a9f09db29b161c1ed2c4090bb989b62709a88c99841c47"
+}
